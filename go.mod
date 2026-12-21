@@ -1,6 +1,6 @@
 module github.com/navidys/gopensky
 
-go 1.26.7
+go 1.26.8
 
 require (
 	github.com/h2non/gock v1.2.0

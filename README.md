@@ -3,7 +3,6 @@
 [![Mentioned in Awesome Go](https://awesome.re/mentioned-badge.svg)](https://github.com/avelino/awesome-go)
 ![Go](https://github.com/navidys/gopensky/workflows/Go/badge.svg)
 [![codecov](https://codecov.io/gh/navidys/gopensky/branch/main/graph/badge.svg)](https://codecov.io/gh/navidys/gopensky)
-[![Go Report](https://goreportcard.com/badge/github.com/navidys/gopensky)](https://goreportcard.com/report/github.com/navidys/gopensky)
 
 This is the golang implementation of the OpenSky network's live API.
 The API lets you retrieve live airspace information (ADS-B and Mode S data) for research and non-commerical purposes.

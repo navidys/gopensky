@@ -2,6 +2,9 @@ name: validate pull requests
 on:
   pull_request:
 
+env:
+  GO_VERSION: '1.26.8'
+
 jobs:
   pre-commit:
     runs-on: ubuntu-latest
@@ -45,7 +48,7 @@ jobs:
     steps:
       - uses: actions/setup-go@v3
         with:
-          go-version: '1.25.9'
+          go-version: ${{ env.GO_VERSION }}
       - uses: actions/checkout@v3
       - run: |
           go mod tidy
@@ -59,7 +62,7 @@ jobs:
     steps:
       - uses: actions/setup-go@v3
         with:
-          go-version: '1.25.9'
+          go-version: ${{ env.GO_VERSION }}
       - uses: actions/checkout@v3
       - run: |
           dnf -y install make awk gcc glib2-devel glibc-static golang
@@ -74,7 +77,7 @@ jobs:
     - name: Set up Go
       uses: actions/setup-go@v3
       with:
-        go-version: 1.25.9
+        go-version: ${{ env.GO_VERSION }}
       id: go
 
     - name: Check out code into the Go module directory
