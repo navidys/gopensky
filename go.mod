@@ -5,7 +5,7 @@ go 1.26.8
 require (
 	github.com/h2non/gock v1.2.0
 	github.com/onsi/ginkgo/v2 v2.39.0
-	github.com/onsi/gomega v1.47.0
+	github.com/onsi/gomega v1.47.1
 	github.com/rs/zerolog v1.35.1
 )
 
